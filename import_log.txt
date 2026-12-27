@@ -1,0 +1,3 @@
+Shared Memory Provider: No process is on the other end of the pipe.
+
+Communication link failure

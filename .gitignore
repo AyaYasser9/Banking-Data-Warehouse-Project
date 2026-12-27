@@ -1,0 +1,5 @@
+sql_source/transactions_inserts.sql
+Bank_DWH_project.pbix
+DWH_PROJECT(ssis)/**/bin/
+DWH_PROJECT(ssis)/**/obj/
+*.vs/
