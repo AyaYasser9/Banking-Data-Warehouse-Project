@@ -1,8 +1,8 @@
-\# Banking Data Warehouse \& Analytics Project
+\ Banking Data Warehouse \& Analytics Project
 
 
 
-\## --> Project Overview
+\ --> Project Overview
 
 An end-to-end Data Warehouse solution for a banking platform, built using the Medallion Architecture (Bronze, Silver, Gold). The project ingests data from multiple sources (SQL Server + CSV), applies SCD Type 2 and Incremental Loads, and delivers interactive Power BI dashboards.
 
@@ -12,7 +12,7 @@ An end-to-end Data Warehouse solution for a banking platform, built using the Me
 
 
 
-\## --> Architecture (Medallion)
+\ --> Architecture (Medallion)
 
 
 
@@ -28,7 +28,7 @@ An end-to-end Data Warehouse solution for a banking platform, built using the Me
 
 
 
-\## --> Tech Stack
+\ --> Tech Stack
 
 \- SQL Server (SSMS) - Database \& Stored Procedures
 
@@ -44,7 +44,7 @@ An end-to-end Data Warehouse solution for a banking platform, built using the Me
 
 
 
-\## --> Data Sources
+\ --> Data Sources
 
 1\. SQL Server (bank DB):
 
@@ -66,7 +66,7 @@ An end-to-end Data Warehouse solution for a banking platform, built using the Me
 
 
 
-\## --> ETL Pipeline (SSIS Package)
+\ --> ETL Pipeline (SSIS Package)
 
 
 
@@ -98,7 +98,7 @@ The SSIS package (Package.dtsx) executes the following flow:
 
 
 
-!\[SSIS Control Flow](screenshots/ssis\_control\_flow.png)
+<img width="1277" height="571" alt="ssis_control_flow" src="https://github.com/user-attachments/assets/dd8a1d75-b11a-4a16-a935-3e83bdb6630c" />
 
 
 
@@ -106,7 +106,7 @@ The SSIS package (Package.dtsx) executes the following flow:
 
 
 
-\## --> Star Schema (Gold Layer)
+\ --> Star Schema (Gold Layer)
 
 
 
@@ -126,7 +126,8 @@ Tables \& Keys:
 
 
 
-!\[Star Schema](screenshots/star\_schema.png)
+<img width="1053" height="826" alt="star_schema" src="https://github.com/user-attachments/assets/1c3dbce7-2c0c-4607-a339-64b11b94d409" />
+
 
 
 
@@ -178,13 +179,12 @@ Tables \& Keys:
 
 \- Navigation button to Page 2
 
+<img width="1237" height="696" alt="dashboard_summary" src="https://github.com/user-attachments/assets/799e95e1-6111-4e6e-b303-72d824da8bb0" />
 
 
-!\[Dashboard Summary](screenshots/dashboard\_summary.png)
 
 
-
-\### Page 2: Customer \& Branch Analytics
+\ Page 2: Customer \& Branch Analytics
 
 \- KPI Cards: Total Branches (500), Avg Credit Score (574.49), Avg Balance ($100.18K), Total Accounts (75K)
 
@@ -200,7 +200,8 @@ Tables \& Keys:
 
 
 
-!\[Dashboard Customer \& Branch](screenshots/dashboard\_customer\_branch.png)
+<img width="1237" height="708" alt="dashboard_customer_branch" src="https://github.com/user-attachments/assets/65d7b064-2006-4a3e-b4da-18b545670449" />
+
 
 
 
