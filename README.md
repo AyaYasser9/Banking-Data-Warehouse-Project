@@ -97,7 +97,7 @@ The SSIS package (Package.dtsx) executes the following flow:
 
 
 
-<img width="1277" height="571" alt="ssis_control_flow" src="https://github.com/user-attachments/assets/dd8a1d75-b11a-4a16-a935-3e83bdb6630c" />
+<img width="1277" height="571" alt="pipeline" src="https://github.com/user-attachments/assets/780316d3-827b-416e-941e-5539079a6203" />
 
 
 
@@ -105,7 +105,7 @@ The SSIS package (Package.dtsx) executes the following flow:
 
 
 
---> Star Schema (Gold Layer)
+-->  Schema (Gold Layer)
 
 
 
@@ -125,7 +125,7 @@ Tables & Keys:
 
 
 
-<img width="1053" height="826" alt="star_schema" src="https://github.com/user-attachments/assets/1c3dbce7-2c0c-4607-a339-64b11b94d409" />
+<img width="1140" height="820" alt="schema" src="https://github.com/user-attachments/assets/c88df1f1-3ac3-4218-920b-4ea557f663e8" />
 
 
 
@@ -164,18 +164,13 @@ Tables & Keys:
 Page 1: Financial \& Operations Overview
 
 - KPI Cards: Total Revenue ($5.00bn), Total Transactions (1M), Avg Transaction ($5.00K), Total Customers (50K)
-
 - Revenue Trend by Month (Area Chart)
-
 - Revenue by Account Type (Donut Chart)
-
 - Top 10 Cities by Revenue (Bar Chart)
-
 - Year Slicer
-
 - Navigation button to Page 2
 
-<img width="1237" height="696" alt="dashboard_summary" src="https://github.com/user-attachments/assets/799e95e1-6111-4e6e-b303-72d824da8bb0" />
+<img width="1421" height="802" alt="dashboard_summary" src="https://github.com/user-attachments/assets/737d6129-f9d2-4b81-87e4-e78efa11a0bc" />
 
 
 
@@ -183,20 +178,15 @@ Page 1: Financial \& Operations Overview
 Page 2: Customer \& Branch Analytics
 
 - KPI Cards: Total Branches (500), Avg Credit Score (574.49), Avg Balance ($100.18K), Total Accounts (75K)
-
 - Customers Balance by City (Tree Map)
-
-- Branch Performance by City (Table with Total Balance \& Transactions)
-
+- Branch Performance by City (Table with Total Balance & Transactions)
 - Top 10 Customers by Balance (Bar Chart)
-
 - Year Slicer
-
 - Navigation button back to Page 1
 
 
 
-<img width="1237" height="708" alt="dashboard_customer_branch" src="https://github.com/user-attachments/assets/65d7b064-2006-4a3e-b4da-18b545670449" />
+<img width="1427" height="805" alt="dashboard_customer_branch" src="https://github.com/user-attachments/assets/64f98370-8dbd-44f9-82e0-d7c92fa3e783" />
 
 
 
